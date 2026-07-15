@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindAgent | AI Agent Web Application</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MindAgent home">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span>MindAgent</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="history.html">History</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+    <div class="header-actions">
+      <a class="ghost-button" href="login.html">Log in</a>
+      <a class="primary-button" href="register.html">Create account</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-copy">
+        <h1>MindAgent</h1>
+        <p class="hero-lede">A clean AI assistant workspace for study help, code support, research notes, and remembered conversations.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="dashboard.html">Open dashboard</a>
+          <a class="secondary-button" href="login.html">Sign in</a>
+        </div>
+      </div>
+      <figure class="hero-preview">
+        <img src="assets/images/mindagent-dashboard-concept.png" alt="MindAgent dashboard interface preview">
+      </figure>
+    </section>
+
+    <section class="section-band">
+      <div class="section-heading">
+        <h2>Built around the full AI agent flow</h2>
+        <p>Frontend, Python backend, AI processing, and MongoDB storage are organized as separate layers.</p>
+      </div>
+      <div class="flow-grid">
+        <article class="flow-step">
+          <span class="step-number">01</span>
+          <h3>Message</h3>
+          <p>The user types into the chat interface and sends the request from the frontend.</p>
+        </article>
+        <article class="flow-step">
+          <span class="step-number">02</span>
+          <h3>Process</h3>
+          <p>The Python API validates input, checks the session, and prepares the AI prompt.</p>
+        </article>
+        <article class="flow-step">
+          <span class="step-number">03</span>
+          <h3>Remember</h3>
+          <p>Chat history and useful memory can be saved in MongoDB for later conversations.</p>
+        </article>
+        <article class="flow-step">
+          <span class="step-number">04</span>
+          <h3>Reply</h3>
+          <p>The AI response returns to the browser and appears inside the conversation window.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="split-section">
+      <div>
+        <h2>Student-friendly architecture</h2>
+        <p>The scaffold follows a Flask and PyMongo structure with route, service, model, and utility folders ready for backend implementation.</p>
+      </div>
+      <div class="module-list" aria-label="Project modules">
+        <div>
+          <strong>Frontend</strong>
+          <span>HTML, CSS, empty JavaScript files</span>
+        </div>
+        <div>
+          <strong>Backend</strong>
+          <span>Python module folders and dependencies</span>
+        </div>
+        <div>
+          <strong>Database</strong>
+          <span>MongoDB-ready collections for users, chats, messages, and memory</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>MindAgent</span>
+    <span>AI Agent Web Application</span>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

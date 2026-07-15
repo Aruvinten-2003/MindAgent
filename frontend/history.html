@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>History | MindAgent</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html" aria-label="MindAgent home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MindAgent</span>
+      </a>
+      <a class="new-chat-button" href="dashboard.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <span>New chat</span>
+      </a>
+      <nav class="side-nav" aria-label="Chat navigation">
+        <a href="dashboard.html">AI Chat</a>
+        <a class="active" href="history.html">Chat history</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="content-workspace">
+      <header class="app-topbar">
+        <div>
+          <h1>Chat history</h1>
+          <p>Saved conversations from the MongoDB chat collection.</p>
+        </div>
+        <a class="primary-button compact-button" href="dashboard.html">New chat</a>
+      </header>
+
+      <section class="history-list" aria-label="Saved chats">
+        <article class="history-row">
+          <div>
+            <h2>Python assignment help</h2>
+            <p>Functions, parameters, return values, and examples.</p>
+          </div>
+          <span>Updated today</span>
+        </article>
+        <article class="history-row">
+          <div>
+            <h2>MongoDB basics</h2>
+            <p>Collections, documents, ObjectId, and chat storage structure.</p>
+          </div>
+          <span>Yesterday</span>
+        </article>
+        <article class="history-row">
+          <div>
+            <h2>Research notes</h2>
+            <p>Summary outline and revision notes for an AI agent project.</p>
+          </div>
+          <span>Monday</span>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="js/chat.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in | MindAgent</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-panel">
+      <a class="brand auth-brand" href="index.html" aria-label="MindAgent home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MindAgent</span>
+      </a>
+      <h1>Welcome back</h1>
+      <p>Continue your AI conversations, saved notes, and study sessions.</p>
+      <form class="auth-form" action="dashboard.html">
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+        <div class="form-row">
+          <label class="checkbox-row">
+            <input type="checkbox" name="remember">
+            <span>Remember me</span>
+          </label>
+          <a href="settings.html">Account help</a>
+        </div>
+
+        <button class="primary-button wide-button" type="submit">Log in</button>
+      </form>
+      <p class="auth-switch">New to MindAgent? <a href="register.html">Create an account</a></p>
+    </section>
+    <aside class="auth-visual">
+      <div class="mini-chat">
+        <div class="mini-message agent">Your study plan is ready.</div>
+        <div class="mini-message user">Add Python examples.</div>
+        <div class="mini-message agent">Done. I saved this preference to memory.</div>
+      </div>
+    </aside>
+  </main>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

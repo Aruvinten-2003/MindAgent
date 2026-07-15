@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create account | MindAgent</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-panel">
+      <a class="brand auth-brand" href="index.html" aria-label="MindAgent home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MindAgent</span>
+      </a>
+      <h1>Create your account</h1>
+      <p>Start a personal AI workspace with saved chats and memory-ready settings.</p>
+      <form class="auth-form" action="dashboard.html">
+        <label for="username">Username</label>
+        <input id="username" name="username" type="text" autocomplete="username" required>
+
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" autocomplete="new-password" required>
+
+        <button class="primary-button wide-button" type="submit">Create account</button>
+      </form>
+      <p class="auth-switch">Already registered? <a href="login.html">Log in</a></p>
+    </section>
+    <aside class="auth-visual register-visual">
+      <div class="memory-stack">
+        <div>
+          <strong>Memory</strong>
+          <span>Step-by-step explanations</span>
+        </div>
+        <div>
+          <strong>Focus</strong>
+          <span>Assignments, code, research</span>
+        </div>
+        <div>
+          <strong>History</strong>
+          <span>Saved chat sessions</span>
+        </div>
+      </div>
+    </aside>
+  </main>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

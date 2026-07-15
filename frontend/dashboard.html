@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | MindAgent</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app-page">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html" aria-label="MindAgent home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span>MindAgent</span>
+      </a>
+      <a class="new-chat-button" href="dashboard.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <span>New chat</span>
+      </a>
+      <nav class="side-nav" aria-label="Chat navigation">
+        <a class="active" href="dashboard.html">AI Chat</a>
+        <a href="history.html">Chat history</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+      <div class="sidebar-section">
+        <h2>Recent chats</h2>
+        <a href="history.html">Study plan</a>
+        <a href="history.html">Code help</a>
+        <a href="history.html">Research notes</a>
+      </div>
+    </aside>
+
+    <main class="chat-workspace">
+      <header class="app-topbar">
+        <div>
+          <h1>AI Chat</h1>
+          <p>Ask MindAgent anything.</p>
+        </div>
+        <a class="icon-button" href="settings.html" aria-label="Open settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5A3.5 3.5 0 1 0 12 8a3.5 3.5 0 0 0 0 7.5Z"/><path d="M19.4 15a1.8 1.8 0 0 0 .36 1.98l.04.04a2.1 2.1 0 0 1-2.97 2.97l-.04-.04A1.8 1.8 0 0 0 14.8 19a1.8 1.8 0 0 0-1.1 1.65V20.8a2.1 2.1 0 0 1-4.2 0v-.15A1.8 1.8 0 0 0 8.4 19a1.8 1.8 0 0 0-1.98.36l-.04.04a2.1 2.1 0 0 1-2.97-2.97l.04-.04A1.8 1.8 0 0 0 4 14.8a1.8 1.8 0 0 0-1.65-1.1H2.2a2.1 2.1 0 0 1 0-4.2h.15A1.8 1.8 0 0 0 4 8.4a1.8 1.8 0 0 0-.36-1.98l-.04-.04a2.1 2.1 0 0 1 2.97-2.97l.04.04A1.8 1.8 0 0 0 8.2 4a1.8 1.8 0 0 0 1.1-1.65V2.2a2.1 2.1 0 0 1 4.2 0v.15A1.8 1.8 0 0 0 14.6 4a1.8 1.8 0 0 0 1.98-.36l.04-.04a2.1 2.1 0 0 1 2.97 2.97l-.04.04A1.8 1.8 0 0 0 19 8.2a1.8 1.8 0 0 0 1.65 1.1h.15a2.1 2.1 0 0 1 0 4.2h-.15A1.8 1.8 0 0 0 19.4 15Z"/></svg>
+        </a>
+      </header>
+
+      <section class="chat-layout">
+        <div class="chat-panel">
+          <div class="chat-stream" aria-label="Conversation">
+            <article class="message-row agent-row">
+              <div class="avatar">M</div>
+              <div class="message-bubble agent-bubble">
+                <p>Hi, I am MindAgent. I can help with study planning, code explanation, summaries, and research notes.</p>
+              </div>
+            </article>
+            <article class="message-row user-row">
+              <div class="message-bubble user-bubble">
+                <p>Explain MongoDB in simple words.</p>
+              </div>
+            </article>
+            <article class="message-row agent-row">
+              <div class="avatar">M</div>
+              <div class="message-bubble agent-bubble">
+                <p>MongoDB stores information as flexible documents. It works well for chat history because every message can keep text, sender, time, and chat details together.</p>
+              </div>
+            </article>
+          </div>
+          <form class="composer" action="#">
+            <label class="sr-only" for="message">Message</label>
+            <textarea id="message" name="message" rows="2" placeholder="Ask MindAgent anything"></textarea>
+            <button class="send-button" type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 16-8-5 16-3-7-8-1Z"/><path d="m12 13 8-9"/></svg>
+            </button>
+          </form>
+        </div>
+
+        <aside class="memory-panel">
+          <h2>Memory</h2>
+          <div class="memory-item">
+            <span>Learning preference</span>
+            <strong>Step-by-step explanations</strong>
+          </div>
+          <div class="memory-item">
+            <span>Main topics</span>
+            <strong>Python, MongoDB, assignments</strong>
+          </div>
+          <div class="memory-item">
+            <span>Current mode</span>
+            <strong>Study support</strong>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+  <script src="js/chat.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
